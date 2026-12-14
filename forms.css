@@ -1,0 +1,132 @@
+/* Maison Élise - Contact Page */
+
+.contact-heading {
+background-color: var(--ivory);
+text-align: center;
+padding: 75px 8% 45px;
+}
+
+.contact-heading h1 {
+font-size: 42px;
+margin: 15px 0;
+}
+
+.contact-heading > p:last-child {
+max-width: 650px;
+margin: 0 auto;
+color: var(--charcoal);
+}
+
+/* Contact Layout */
+.contact-section {
+background-color: var(--ivory);
+display: grid;
+grid-template-columns: 1fr 1.2fr;
+gap: 55px;
+padding: 50px 9% 90px;
+}
+
+/* Contact Information */
+.contact-info {
+background-color: var(--black);
+color: var(--ivory);
+padding: 45px;
+border-top: 3px solid var(--gold);
+}
+
+.contact-info h2 {
+font-size: 32px;
+margin: 18px 0;
+}
+
+.contact-info > p:not(.eyebrow) {
+color: var(--muted);
+}
+
+.contact-detail {
+margin-top: 35px;
+}
+
+.contact-detail h3 {
+color: var(--gold);
+margin-bottom: 8px;
+}
+
+.contact-detail p {
+color: var(--muted);
+}
+
+/* Contact Form */
+.contact-form {
+background-color: var(--white);
+padding: 40px;
+border: 1px solid #E5DED2;
+}
+
+.contact-form h2 {
+font-size: 28px;
+margin-bottom: 25px;
+}
+
+.contact-form label {
+display: block;
+margin: 17px 0 7px;
+font-size: 14px;
+font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+width: 100%;
+padding: 13px;
+border: 1px solid #D8D0C4;
+background-color: var(--ivory);
+font-family: inherit;
+font-size: 14px;
+}
+
+.contact-form textarea {
+resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+outline: 1px solid var(--gold);
+border-color: var(--gold);
+}
+
+.contact-form .button {
+cursor: pointer;
+margin-top: 25px;
+font-family: inherit;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+.contact-heading h1 {
+font-size: 32px;
+}
+
+.contact-section {
+grid-template-columns: 1fr;
+padding: 35px 6% 60px;
+gap: 25px;
+}
+
+.contact-info,
+.contact-form {
+padding: 30px;
+}
+}
+
+@media (max-width: 480px) {
+
+.contact-heading {
+padding: 50px 6% 30px;
+}
+
+.contact-heading h1 {
+font-size: 28px;
+}
+}

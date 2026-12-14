@@ -1,0 +1,63 @@
+/* Maison Élise - Gallery */
+
+
+.gallery-section {
+background-color: var(--ivory);
+padding: 80px 7%;
+text-align: center;
+}
+
+.gallery-section h1 {
+font-size: 42px;
+margin: 15px 0;
+}
+
+.gallery-section > p {
+color: var(--charcoal);
+margin-bottom: 45px;
+}
+
+/* Gallery Images */
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 20px;
+}
+
+.gallery-grid img {
+width: 100%;
+height: 280px;
+object-fit: cover;
+border: 1px solid var(--gold);
+transition: transform 0.4s ease;
+}
+
+.gallery-grid img:hover {
+transform: scale(1.03);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+.gallery-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+.gallery-section {
+padding: 55px 6%;
+}
+
+.gallery-section h1 {
+font-size: 32px;
+}
+
+.gallery-grid {
+grid-template-columns: 1fr;
+}
+
+.gallery-grid img {
+height: 300px;
+}
+}
